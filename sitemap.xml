@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://clinicbasics.jp/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://clinicbasics.jp/about.html</loc>
@@ -50,11 +50,11 @@
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/08-finasteride-side-effects.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/09-dutasteride-side-effects.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/10-aga-initial-shedding.html</loc>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/14-aga-if-stopped.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/15-iryo-datsumo-sessions.html</loc>
@@ -107,6 +107,10 @@
   <url>
     <loc>https://clinicbasics.jp/articles/22-aga-missed-dose.html</loc>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://clinicbasics.jp/articles/23-aga-partner-pregnancy.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>
 
