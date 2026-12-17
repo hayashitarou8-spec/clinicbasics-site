@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://clinicbasics.jp/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://clinicbasics.jp/about.html</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/01-first-visit-checklist.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/02-how-to-read-costs.html</loc>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/10-aga-initial-shedding.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/11-minoxidil-topical-otc.html</loc>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/17-aga-first-exam.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/18-iryo-datsumo-pain.html</loc>
@@ -147,6 +147,10 @@
   <url>
     <loc>https://clinicbasics.jp/articles/32-female-pattern-hair-loss.html</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://clinicbasics.jp/articles/33-aga-early-signs.html</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>
 
