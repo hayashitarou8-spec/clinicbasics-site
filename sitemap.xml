@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://clinicbasics.jp/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://clinicbasics.jp/about.html</loc>
@@ -166,7 +166,7 @@
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/37-alopecia-areata.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/38-telogen-effluvium.html</loc>
@@ -174,11 +174,15 @@
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/39-trichotillomania.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://clinicbasics.jp/articles/40-scarring-alopecia.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://clinicbasics.jp/articles/41-tinea-capitis.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>
 
