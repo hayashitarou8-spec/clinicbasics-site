@@ -479,3 +479,12 @@ img {
     grid-template-columns: 1fr;
   }
 }
+
+.pr-block--hair .pr-clinic {
+  margin: 0.9rem 0 0.25rem;
+}
+
+/* The tracking pixel sits on the line after the button. */
+.pr-block a {
+  margin-bottom: 0.25rem;
+}
